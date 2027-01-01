@@ -120,3 +120,7 @@ body{overflow-wrap:break-word}
   .cols{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ruler span{transition:none}}
+
+/* Hyphenate headings only when the text is large for the column (enlarged text). */
+main{container-type:inline-size}
+@container (max-width:18em){h1,h2,h3,.lane-name,.addr,address{hyphens:auto}}
