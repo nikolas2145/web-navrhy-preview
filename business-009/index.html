@@ -10,14 +10,15 @@
 <meta property="og:title" content="Nezávislý návrh: Krby Jucha Třinec">
 <meta property="og:description" content="Koncept, ne oficiální web. Krby, kamna a sporáky na míru a příprava na první schůzku.">
 <meta property="og:image" content="https://nikolas2145.github.io/web-navrhy-preview/business-009/assets/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23245443'/%3E%3Crect x='3' y='3' width='10' height='10' rx='1' fill='none' stroke='%239fc4b2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='1.5' fill='%23245443'/%3E%3Cpath d='M8 27V16a8 8 0 0 1 16 0v11z' fill='%23f3f4f1'/%3E%3Cpath d='M16 26c-3 0-4.6-1.900-4.600-4.200 0-3.100 3.400-4.300 3.800-7.300 2.800 1.900 5.400 4.300 5.400 7.300 0 2.300-1.600 4.200-4.600 4.200z' fill='%23b4521f'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/newsreader-latin-ext-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/obalka-1100.webp" imagesrcset="assets/obalka-800.webp 800w, assets/obalka-1100.webp 1100w, assets/obalka-1600.webp 1600w, assets/obalka-2400.webp 2400w" imagesizes="(min-width:900px) 62vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:900px)" imagesrcset="assets/obalka-800.webp 800w, assets/obalka-1100.webp 1100w, assets/obalka-1600.webp 1600w, assets/obalka-2400.webp 2400w" imagesizes="max(62vw, min(129vh, 1250px))" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width:899.98px)" imagesrcset="assets/obalka-m-600.webp 600w, assets/obalka-m-900.webp 900w, assets/obalka-m-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#reseni">Přeskočit na řešení</a>
+<a class="skip" href="#reseni">Přeskočit na srovnání krbu a kamen</a>
 <p class="concept">Nezávislý návrh. Toto není oficiální web firmy.</p>
 
 <header class="cover">
@@ -25,99 +26,133 @@
     <p class="brand">Krby Jucha</p>
     <h1>Krby a kamna na míru z&nbsp;Třince</h1>
     <p class="lead">Rodinná firma od roku 1998. Poradí, navrhne a postaví.</p>
-    <nav aria-label="Na stránce"><a href="#postup">Postup</a><a href="#schuzka">Co vzít s sebou</a><a href="#navsteva">Kde nás najdete</a></nav>
+    <p class="actions"><a class="btn" href="tel:+420605249566">Zavolat <span>605 249 566</span></a> <a class="go" href="#reference">Hotové práce firmy</a></p>
+    <nav aria-label="Na stránce"><a href="#reseni">Krb, nebo kamna</a><a href="#postup">Postup</a><a href="#schuzka">Schůzka</a><a href="#navsteva">Kontakt</a></nav>
   </div>
   <figure>
-    <img src="assets/obalka-1600.webp" srcset="assets/obalka-800.webp 800w, assets/obalka-1100.webp 1100w, assets/obalka-1600.webp 1600w, assets/obalka-2400.webp 2400w" sizes="(min-width:900px) 62vw, 100vw" width="1600" height="1067" alt="Světlý obývací pokoj s kamny mezi dvěma okny" fetchpriority="high">
+    <picture>
+      <source media="(max-width:899.98px)" srcset="assets/obalka-m-600.webp 600w, assets/obalka-m-900.webp 900w, assets/obalka-m-1200.webp 1200w" sizes="100vw" width="1200" height="1200">
+      <img src="assets/obalka-1100.webp" srcset="assets/obalka-800.webp 800w, assets/obalka-1100.webp 1100w, assets/obalka-1600.webp 1600w, assets/obalka-2400.webp 2400w" sizes="max(62vw, min(129vh, 1250px))" width="1600" height="1067" alt="Světlý obývací pokoj s kamny mezi dvěma okny" fetchpriority="high">
+    </picture>
     <figcaption>Obrazová inspirace, ne realizace firmy</figcaption>
   </figure>
 </header>
 
 <main>
 <section id="reseni" aria-labelledby="reseni-h">
-  <h2 class="sr" id="reseni-h">Řešení</h2>
-  <ul class="tiles"><li><a href="#krby">Krby</a></li><li><a href="#kamna">Kamna</a></li><li><a href="#sporaky">Sporáky a linky</a></li><li><a href="#obklady">Obklady a dlažby</a></li></ul>
-<article class="chapter ch-krby" id="krby">
-<figure><img src="assets/krby-700.webp" srcset="assets/krby-700.webp 700w, assets/krby-1400.webp 1400w" sizes="(min-width:900px) 55vw, 100vw" width="1400" height="933" loading="lazy" alt="Obývací pokoj se zděným krbem a dřevěnou římsou"><figcaption>Ilustrační foto</figcaption></figure>
-<div class="text"><h2>Krby</h2><p class="deck">Teplovzdušné, akumulační nebo teplovodní. Liší se tím, jak teplo předávají dál.</p>
-<details class="more"><summary>Otevřít kapitolu<span class="sr">: Krby</span></summary>
-<div class="story"><p>Firma staví teplovzdušné, akumulační a teplovodní krby, a také krby zahradní.</p><p>Teplovzdušný krb ohřívá hlavně vzduch a hřeje rychle. Akumulační ukládá teplo do hmoty a vydává ho pozvolna. Teplovodní předává část tepla do vody v otopné soustavě.</p><p>Na schůzce se ptejte, který princip odpovídá tomu, jak dům používáte a čím ho vytápíte.</p><h3>Na co se ptát sami sebe</h3><ul><li>Chcete teplo hned po zatopení, nebo dlouho po vyhasnutí?</li><li>Má krb pomáhat topit i v dalších místnostech?</li><li>Kudy povede komín?</li></ul><p><a href="https://www.krbyjucha.cz/reference/" rel="noopener">Skutečné realizace na webu firmy</a></p></div></details></div></article>
-<article class="chapter ch-kamna" id="kamna">
-<figure><img src="assets/kamna-700.webp" srcset="assets/kamna-700.webp 700w, assets/kamna-1400.webp 1400w" sizes="(min-width:900px) 55vw, 100vw" width="1400" height="933" loading="lazy" alt="Oheň za zdobenou mřížkou dvířek v zelených kachlích"><figcaption>Ilustrační foto</figcaption></figure>
-<div class="text"><h2>Kamna a sálavé stavby</h2><p class="deck">Zděná kamna, která hřejí sáláním, třeba s kachlovým obkladem.</p>
-<details class="more"><summary>Otevřít kapitolu<span class="sr">: Kamna a sálavé stavby</span></summary>
-<div class="story"><p>Mezi realizacemi, které firma zveřejnila, jsou sálavé a akumulační krby a kamna s krbovou vložkou, některé s kachlovým nebo kamenným obkladem.</p><p>Stavba se navrhuje pro konkrétní místnost. Vzhled obkladu a výkon se proto vybírají spolu, ne zvlášť.</p><h3>Na co se ptát sami sebe</h3><ul><li>Jak velký prostor mají kamna vyhřát?</li><li>Kachle, keramika, nebo přírodní kámen?</li><li>Chcete na kamnech i místo k sezení nebo niku na dřevo?</li></ul><p><a href="https://www.krbyjucha.cz/reference/" rel="noopener">Skutečné realizace na webu firmy</a></p></div></details></div></article>
-<article class="chapter ch-sporaky" id="sporaky">
-<figure><img src="assets/sporaky-700.webp" srcset="assets/sporaky-700.webp 700w, assets/sporaky-1200.webp 1200w" sizes="(min-width:900px) 55vw, 100vw" width="1200" height="1800" loading="lazy" alt="Zděný sporák na dřevo s cihlovým obložením"><figcaption>Ilustrační foto</figcaption></figure>
-<div class="text"><h2>Sporáky a zděné kuchyně</h2><p class="deck">Sporák na dřevo a zděná kuchyňská linka navržená k sobě.</p>
-<details class="more"><summary>Otevřít kapitolu<span class="sr">: Sporáky a zděné kuchyně</span></summary>
-<div class="story"><p>Firma staví sporáky a zděné kuchyňské linky. Podobu řeší se zákazníkem podle domluvy.</p><p>U kuchyně pomůže vědět, co na sporáku chcete dělat a jak má navazovat na zbytek linky.</p><h3>Na co se ptát sami sebe</h3><ul><li>Budete na sporáku vařit denně, nebo jen občas?</li><li>Má sporák i přitápět?</li><li>Jaké spotřebiče a dřez budou vedle?</li></ul><p><a href="https://www.krbyjucha.cz/reference/" rel="noopener">Skutečné realizace na webu firmy</a></p></div></details></div></article>
-<article class="chapter ch-obklady" id="obklady">
-<figure><img src="assets/obklady-700.webp" srcset="assets/obklady-700.webp 700w, assets/obklady-1400.webp 1400w" sizes="(min-width:900px) 55vw, 100vw" width="1400" height="933" loading="lazy" alt="Detail keramické dlažby v teplých odstínech"><figcaption>Ilustrační foto</figcaption></figure>
-<div class="text"><h2>Obklady a dlažby</h2><p class="deck">Povrchy kolem topeniště i jinde v domě.</p>
-<details class="more"><summary>Otevřít kapitolu<span class="sr">: Obklady a dlažby</span></summary>
-<div class="story"><p>Vedle topenišť firma provádí obklady a dlažby.</p><p>U krbu nebo kamen má smysl domluvit podlahu a obklad současně se stavbou, aby na sebe navazovaly.</p><h3>Na co se ptát sami sebe</h3><ul><li>Kterých ploch se práce týká a kolik mají metrů?</li><li>Máte už vybraný materiál?</li><li>V jaké fázi je stavba nebo rekonstrukce?</li></ul><p><a href="https://www.krbyjucha.cz/reference/" rel="noopener">Skutečné realizace na webu firmy</a></p></div></details></div></article>
-  <div class="aside">
-    <div><h3>Na zakázku se staví</h3><p>Krby, zahradní krby, kamna, sporáky, komíny, zděné kuchyňské linky, obklady a dlažby.</p></div>
-    <div><h3>V prodejně koupíte</h3><p>Kamna, krbové vložky, izolační a akumulační desky, materiál ke stavbě, krbové nářadí a doplňky. Dostupnost si ověřte.</p></div>
-    <div><h3>Skutečné realizace</h3><p>Fotografie hotových prací má firma na svém webu. <a href="https://www.krbyjucha.cz/reference/" rel="noopener">Prohlédnout reference</a></p></div>
+  <div class="intro">
+    <h2 id="reseni-h">Krb, nebo kamna?</h2>
+    <p>U krbu jde hlavně o výhled na oheň, u zděných kamen o teplo, které dlouho sálá.</p>
+    <p class="aside-note">Volně stojící kovová kamna jako na úvodní fotce jsou jiný typ. Na nabídku v prodejně se zeptejte telefonem.</p>
   </div>
+  <div class="pair">
+<article class="chapter ch-krby" id="krby">
+<figure><img src="assets/krby-700.webp" srcset="assets/krby-700.webp 700w, assets/krby-1400.webp 1400w" sizes="(min-width:900px) 36rem, 46vw" data-full="assets/krby-1400.webp" width="1400" height="933" loading="lazy" alt="Obývací pokoj se zděným krbem a dřevěnou římsou"><figcaption>Ilustrační foto</figcaption></figure>
+<div class="text"><svg class="scheme" viewBox="0 0 200 150" role="img" aria-label="Schéma krbu: velké okno do ohně, chladný vzduch vstupuje dole a teplý vychází mřížkami nahoře">
+<path class="s-wall" d="M44 142V46l22-16h68l22 16v96"/><path class="s-line" d="M90 30V6M110 30V6"/>
+<rect class="s-glass" x="60" y="66" width="80" height="50"/><path class="s-fire" d="M100 111c-13 0-20-7-20-17 0-7 5-11 8-17 1 6 3 8 6 9-1-8 3-14 9-19 0 11 17 15 17 28 0 9-7 16-20 16z"/>
+<path class="s-line" d="M68 48h18M68 54h18M114 48h18M114 54h18"/>
+<path class="s-heat" d="M72 40C60 30 44 30 30 22m0 0 11 1m-11-1 6 9M128 40c12-10 28-10 42-18m0 0-11 1m11-1-6 9"/>
+<path class="s-cool" d="M12 132h34m0 0-8-5m8 5-8 5M188 132h-34m0 0 8-5m-8 5 8 5"/><path class="s-line" d="M8 143h184"/></svg><h2>Krby</h2><p class="deck">Velké okno do ohně. Teplovzdušný, akumulační a teplovodní se liší tím, jak teplo předávají.</p>
+<details class="more"><summary>Tři druhy<span class="sr">: Krby</span></summary>
+<div class="story"><p>Firma staví teplovzdušné, akumulační a teplovodní krby, a také krby zahradní.</p><p>Teplovzdušný krb ohřívá hlavně vzduch a hřeje rychle. Akumulační ukládá teplo do hmoty a vydává ho pozvolna. Teplovodní předává část tepla do vody v otopné soustavě.</p><p>Na schůzce se ptejte, který princip odpovídá tomu, jak dům používáte a čím ho vytápíte.</p><h3>Co si rozmyslet</h3><ul><li>Chcete teplo hned po zatopení, nebo i dlouho po vyhasnutí?</li><li>Má krb pomáhat topit i v dalších místnostech?</li><li>Kudy povede komín?</li></ul></div></details></div></article>
+<article class="chapter ch-kamna" id="kamna">
+<figure><img src="assets/kachle-700.webp" srcset="assets/kachle-700.webp 700w, assets/kachle-1040.webp 1040w" sizes="(min-width:900px) 36rem, 46vw" data-full="assets/kachle-1040.webp" width="1040" height="693" loading="lazy" alt="Zelené kachle a oheň za zdobenou mřížkou dvířek"><figcaption>Ilustrační foto: detail dvířek</figcaption></figure>
+<div class="text"><svg class="scheme" viewBox="0 0 200 150" role="img" aria-label="Schéma kamen: zděné kachlové těleso, spaliny v něm procházejí tahy a teplo sálá z celého povrchu">
+<path class="s-line" d="M92 30V6M108 30V6"/><g class="s-tiles"><rect x="62" y="30" width="19" height="19"/><rect x="81" y="30" width="19" height="19"/><rect x="100" y="30" width="19" height="19"/><rect x="119" y="30" width="19" height="19"/><rect x="62" y="49" width="19" height="19"/><rect x="81" y="49" width="19" height="19"/><rect x="100" y="49" width="19" height="19"/><rect x="119" y="49" width="19" height="19"/><rect x="62" y="68" width="19" height="19"/><rect x="81" y="68" width="19" height="19"/><rect x="100" y="68" width="19" height="19"/><rect x="119" y="68" width="19" height="19"/><rect x="62" y="87" width="19" height="19"/><rect x="81" y="87" width="19" height="19"/><rect x="100" y="87" width="19" height="19"/><rect x="119" y="87" width="19" height="19"/><rect x="62" y="106" width="19" height="19"/><rect x="81" y="106" width="19" height="19"/><rect x="100" y="106" width="19" height="19"/><rect x="119" y="106" width="19" height="19"/><rect x="62" y="125" width="19" height="19"/><rect x="81" y="125" width="19" height="19"/><rect x="100" y="125" width="19" height="19"/><rect x="119" y="125" width="19" height="19"/></g>
+<path class="s-flue" d="M100 106V92H74V76h52V58H74V42h26V30"/>
+<rect class="s-glass" x="83" y="106" width="34" height="28"/><path class="s-fire" d="M100 132c-7 0-11-4-11-9 0-4 3-6 4-9 1 3 2 4 3 5 0-5 2-8 5-10 0 6 9 8 9 14 0 5-3 9-10 9z"/>
+<path class="s-heat" d="M52 62q-9 12 0 24t0 24M36 52q-13 17 0 34t0 34M148 62q9 12 0 24t0 24M164 52q13 17 0 34t0 34"/><path class="s-line" d="M8 143h184"/></svg><h2>Zděná kamna</h2><p class="deck">Oheň nahřeje zděné těleso a to pak teplo pozvolna sálá do místnosti. Povrch bývá z kachlů nebo kamene.</p>
+<details class="more"><summary>Jak hřejí<span class="sr">: Zděná kamna</span></summary>
+<div class="story"><p>Firma ukazuje v galerii sálavé a akumulační krby i kamna s krbovou vložkou, některé s kachlovým nebo kamenným obkladem.</p><p>Kamna se navrhují pro konkrétní místnost. Vzhled obkladu a výkon se proto vybírají spolu.</p><h3>Co si rozmyslet</h3><ul><li>Jak velký prostor mají kamna vyhřát?</li><li>Kachle, keramika, nebo přírodní kámen?</li><li>Chcete na kamnech i místo k sezení nebo niku na dřevo?</li></ul></div></details></div></article>
+  </div>
+  <p class="note">Schémata jsou zjednodušená, nejde o konkrétní výrobky.</p>
+  <div class="rows">
+<article class="chapter ch-sporaky" id="sporaky">
+<figure><img src="assets/sporaky-400.webp" srcset="assets/sporaky-400.webp 400w, assets/sporaky-700.webp 700w" sizes="(min-width:900px) 17rem, 34vw" data-full="assets/sporaky-700.webp" width="1200" height="1800" loading="lazy" alt="Zděný sporák na dřevo s cihlovým obložením"><figcaption>Ilustrační foto</figcaption></figure>
+<div class="text"><h2>Sporáky a zděné kuchyně</h2><p class="deck">Sporák na dřevo a zděná kuchyňská linka navržená k sobě.</p>
+<details class="more"><summary>Vaření na dřevě<span class="sr">: Sporáky a zděné kuchyně</span></summary>
+<div class="story"><p>Firma staví sporáky a zděné kuchyňské linky. Podobu řeší se zákazníkem podle domluvy.</p><p>U kuchyně pomůže vědět, co na sporáku chcete dělat a jak má navazovat na zbytek linky.</p><h3>Co si rozmyslet</h3><ul><li>Budete na sporáku vařit denně, nebo jen občas?</li><li>Má sporák i přitápět?</li><li>Jaké spotřebiče a dřez budou vedle?</li></ul></div></details></div></article>
+<article class="chapter ch-obklady" id="obklady">
+<figure><img src="assets/obklady-360.webp" srcset="assets/obklady-360.webp 360w, assets/obklady-1400.webp 1400w" sizes="(min-width:900px) 17rem, 34vw" data-full="assets/obklady-1400.webp" width="1400" height="933" loading="lazy" alt="Detail keramické dlažby v teplých odstínech"><figcaption>Ilustrační foto: vzorek dlažby</figcaption></figure>
+<div class="text"><h2>Obklady a dlažby</h2><p class="deck">Podlaha a stěna kolem topeniště. Nejlépe se řeší současně se stavbou, aby na sebe plochy navazovaly.</p>
+<details class="more"><summary>Obklad kolem topeniště<span class="sr">: Obklady a dlažby</span></summary>
+<div class="story"><p>Vedle topenišť firma provádí obklady a dlažby, a to i jinde v domě.</p><p>Podlaha pod kamny nebo před krbem musí snést teplo i vypadlou jiskru. Materiál se proto vybírá spolu s topeništěm.</p><h3>Co si rozmyslet</h3><ul><li>Kterých ploch se práce týká a kolik mají metrů?</li><li>Máte už vybraný materiál?</li><li>V jaké fázi je stavba nebo rekonstrukce?</li></ul></div></details></div></article>
+  </div>
+</section>
+
+<section class="works" id="reference" tabindex="-1" aria-labelledby="reference-h">
+  <div>
+    <h2 id="reference-h">Hotové práce firmy</h2>
+    <p>Fotky na této stránce jsou jen ilustrační. Skutečné krby a kamna od firmy najdete v galerii na jejím webu.</p>
+    <p><a class="btn" href="https://www.krbyjucha.cz/reference/" rel="noopener">Otevřít reference na krbyjucha.cz</a></p>
+  </div>
+  <dl>
+    <div><dt>Na zakázku se staví</dt><dd>krby i zahradní krby, kamna, sporáky, komíny, zděné kuchyňské linky, obklady a dlažby</dd></div>
+    <div><dt>V prodejně koupíte</dt><dd>kamna, krbové vložky, izolační a akumulační desky, stavební materiál, krbové nářadí a doplňky (dostupnost si ověřte)</dd></div>
+  </dl>
 </section>
 
 <section class="process" id="postup">
   <h2>Od schůzky k&nbsp;předání</h2>
   <ol>
-    <li><h3>Sejdete se</h3><p>Řeknete, co si představujete. Dostanete radu a návrh. Když je potřeba, firma přijede na místo a zaměří ho.</p></li>
+    <li><h3>Sejdete se</h3><p>Řeknete, co si představujete, a dostanete radu a návrh. Když je potřeba, firma přijede na místo a zaměří ho.</p></li>
     <li><h3>Dostanete cenu</h3><p>K návrhu vznikne cenová kalkulace.</p></li>
     <li><h3>Domluvíte termín</h3><p>Až nabídku odsouhlasíte.</p></li>
-    <li><h3>Staví se</h3><p>Realizace podle schváleného návrhu.</p></li>
+    <li><h3>Staví se</h3><p>Podle schváleného návrhu.</p></li>
     <li><h3>Převezmete dílo</h3><p>Při předání uvidíte, že vše funguje, jak má.</p></li>
   </ol>
 </section>
 
-<section class="prep" id="schuzka">
+<section class="prep" id="schuzka" tabindex="-1">
   <div class="head">
     <h2>Co vzít na první schůzku</h2>
-    <p>Naše doporučení, ne podmínky firmy. Přinesete-li i jen část, je od čeho začít.</p>
-    <p class="count" role="status"></p>
+    <p>Nemusíte mít všechno. I pár věcí ze seznamu rozhovor výrazně posune. Není to podmínka, jen pomůcka k přípravě.</p>
+    <div class="meter"><p class="count" role="status"></p><span class="wall" aria-hidden="true"></span></div>
+    <p class="next">Až budete chtít, zavolejte na <a href="tel:+420605249566">605 249 566</a>.</p>
   </div>
   <ul>
-    <li><label><input type="checkbox"> Půdorys místnosti s rozměry</label></li>
-    <li><label><input type="checkbox"> Fotky místa, kde má topeniště stát, i jeho okolí</label></li>
-    <li><label><input type="checkbox"> Co víte o komínu, stávajícím nebo plánovaném</label></li>
-    <li><label><input type="checkbox"> Čím dům vytápíte a co má krb nebo kamna umět</label></li>
-    <li><label><input type="checkbox"> Obrázky, které se vám líbí</label></li>
-    <li><label><input type="checkbox"> Fázi stavby a kdy chcete mít hotovo</label></li>
-    <li><label><input type="checkbox"> Přibližný rozpočet</label></li>
+    <li><label><input type="checkbox"> <span>Půdorys místnosti s rozměry</span></label></li>
+    <li><label><input type="checkbox"> <span>Fotky místa, kde má topeniště stát, i jeho okolí</span></label></li>
+    <li><label><input type="checkbox"> <span>Co víte o komínu, stávajícím nebo plánovaném</span></label></li>
+    <li><label><input type="checkbox"> <span>Čím dům vytápíte a co má krb nebo kamna umět</span></label></li>
+    <li><label><input type="checkbox"> <span>Obrázky, které se vám líbí</span></label></li>
+    <li><label><input type="checkbox"> <span>Fázi stavby a kdy chcete mít hotovo</span></label></li>
+    <li><label><input type="checkbox"> <span>Přibližný rozpočet</span></label></li>
   </ul>
 </section>
 
-<section class="visit" id="navsteva">
-  <div>
-    <h2>Kde nás najdete</h2>
-    <address>Lyžbická 1260<br>739 61 Třinec</address>
+<section class="visit" id="navsteva" aria-labelledby="navsteva-h">
+  <div class="where">
+    <h2 id="navsteva-h">Přijďte se poradit</h2>
     <p class="big"><a href="tel:+420605249566">605 249 566</a></p>
-    <p><a href="mailto:krbyjucha@seznam.cz">krbyjucha@seznam.cz</a></p>
+    <address>Lyžbická 1260, 739 61 Třinec</address>
     <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Ly%C5%BEbick%C3%A1+1260+T%C5%99inec" rel="noopener">Otevřít v Mapách Google</a></p>
+    <p><a href="mailto:krbyjucha@seznam.cz">krbyjucha@seznam.cz</a></p>
   </div>
-  <div>
-    <h3>Otevírací doba</h3>
-    <dl><div><dt>Pondělí</dt><dd>9–14 a 16–18</dd></div><div><dt>Úterý</dt><dd>9–14</dd></div><div><dt>Středa</dt><dd>9–14</dd></div><div><dt>Čtvrtek</dt><dd>9–14 a 16–18</dd></div><div><dt>Pátek</dt><dd>9–14, 16–18 konzultace ke krbům</dd></div></dl>
-    <p class="small">Podle webu firmy. Před cestou si ji potvrďte telefonem.</p>
+  <div class="week">
+    <h3>Kdy má prodejna otevřeno</h3>
+    <dl><div><dt>Pondělí</dt><dd>9–14 a 16–18</dd></div><div><dt>Úterý</dt><dd>9–14</dd></div><div><dt>Středa</dt><dd>9–14</dd></div><div><dt>Čtvrtek</dt><dd>9–14 a 16–18</dd></div><div><dt>Pátek</dt><dd>9–14 a 16–18<small>odpoledne konzultace ke krbům</small></dd></div><div><dt>So a Ne</dt><dd>web firmy neuvádí</dd></div></dl>
+    <p class="small">Podle webu firmy. Před cestou zavolejte.</p>
   </div>
 </section>
 </main>
 
 <footer>
-  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Nic neodesílá, neukládá a neměří návštěvnost. Údaje zkontrolovány 1.&nbsp;1.&nbsp;2027 podle webu firmy a živnostenského rejstříku (Ludevít Jucha, IČO 64960111).</p>
-  <p><a href="https://www.krbyjucha.cz/" rel="noopener">Původní web firmy</a>. Fotografie jsou obrazová inspirace (autoři: Clay Banks, Margo Evardson, Valentin Zickner, Se. Tsuchiya, Everest Louis, <a href="kredity.html">kredity</a>).</p>
+  <p class="sig"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="1.5" fill="#245443"/><path d="M8 27V16a8 8 0 0 1 16 0v11z" fill="#f3f4f1"/><path d="M16 26c-3 0-4.6-1.900-4.600-4.200 0-3.100 3.400-4.300 3.800-7.300 2.800 1.900 5.400 4.300 5.400 7.300 0 2.300-1.600 4.200-4.600 4.200z" fill="#b4521f"/></svg><span>Krby Jucha</span></p>
+  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Údaje k 1.&nbsp;1.&nbsp;2027 podle webu firmy a živnostenského rejstříku (IČO 64960111). <a href="https://www.krbyjucha.cz/" rel="noopener">Původní web firmy</a>. Fotografie: Clay Banks, Margo Evardson, Valentin Zickner, Se. Tsuchiya, Everest Louis (<a href="kredity.html">kredity</a>).</p>
 </footer>
 
 <dialog id="reader" aria-labelledby="reader-h">
   <div class="bar"><h2 id="reader-h"></h2><button type="button" id="close">Zavřít</button></div>
   <img alt="">
-  <p class="illu">Ilustrační foto</p>
+  <p class="illu"></p>
   <div class="content"></div>
+  <div class="foot">
+    <a href="#schuzka" data-go="schuzka">Co vzít na schůzku</a>
+    <a href="#reference" data-go="reference">Hotové práce firmy</a>
+    <button type="button" data-close>Zavřít a pokračovat ve čtení</button>
+  </div>
 </dialog>
 <script src="app.js" defer></script>
 </body>

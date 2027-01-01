@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>ARMA Car Wash Frýdek-Místek – mycí tunel a boxy (nezávislý návrh)</title>
-<meta name="description" content="Koncept webu: vyberte si mytí tunelem nebo vlastní mytí v boxu ve Frýdku-Místku, porovnejte programy a najděte cestu. Není to oficiální web firmy.">
+<meta name="description" content="Koncept webu: mycí tunel s obsluhou nebo samoobslužný box ve Frýdku-Místku, kdy je otevřeno, co umí programy a kudy přijet. Není to oficiální web firmy.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nezávislý návrh: ARMA Car Wash Frýdek-Místek">
 <meta property="og:description" content="Koncept, ne oficiální web. Tunel nebo box, programy a cesta na jednom místě.">
 <meta property="og:image" content="https://nikolas2145.github.io/web-navrhy-preview/business-007/assets/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230B57C2'/%3E%3Cpath d='M3 8h8M8 4l4 4-4 4' fill='none' stroke='%23FFD21F' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d1b26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f4fb3'/%3E%3Cpath d='M5 27V15C5 8 10 4 16 4s11 4 11 11v12Z' fill='%23fff'/%3E%3Cpath d='M10 27V15c0-4 2.5-6 6-6s6 2 6 6v12Z' fill='%230f4fb3'/%3E%3Cpath d='M11.5 12v9M16 10v13M20.5 12v9' stroke='%23ffcc14' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/overpass-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -18,30 +19,32 @@
 <body>
 <a class="skip" href="#vyber">Přeskočit na výběr mytí</a>
 <p class="concept">Nezávislý návrh. Toto není oficiální web firmy.</p>
-<header class="top">
-  <a class="brand" href="#vyber">ARMA Car Wash</a>
+<header class="top wrap">
+  <a class="brand" href="#vyber" aria-label="ARMA Car Wash, na začátek"><svg class="word" viewBox="0 0 146 40" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M0 40V16C0 5 6 0 15 0s15 5 15 16v24H20V31H10v9Z M10 22h10v-5c0-5-2-8-5-8s-5 3-5 8Z M35 40V0h18c8 0 13 5 13 12.5c0 5-2.5 9-7 11L68 40H56.5l-7-14H45v14Z M45 9v9h7c3 0 4-2 4-4.5S55 9 52 9Z M73 40V0h11l8 17 8-17h11v40h-10V19l-5.5 11h-7L83 19v21Z M116 40V16C116 5 122 0 131 0s15 5 15 16v24H136V31H126v9Z M126 22h10v-5c0-5-2-8-5-8s-5 3-5 8Z"/></svg><span>car wash</span></a>
   <nav aria-label="Části stránky"><a href="#tunel">Tunel</a><a href="#boxy">Boxy</a><a href="#cesta">Cesta</a></nav>
 </header>
 
 <main>
-<section class="fork" id="vyber">
-  <div class="fork-photo">
-    <img src="assets/voda-1600.webp" srcset="assets/voda-800.webp 800w, assets/voda-1600.webp 1600w, assets/voda-2400.webp 2400w" sizes="100vw" width="1600" height="1067" alt="Pěna a voda stékající po kapotě auta při mytí (ilustrační fotografie)" fetchpriority="high">
-    <h1>Umyjte auto <span class="nw">ve&nbsp;Frýdku-Místku</span></h1>
-    <small>Ilustrační foto</small>
-  </div>
+<section class="fork wrap" id="vyber">
+  <h1>Umyjte auto <span class="nw">ve&nbsp;Frýdku-Místku</span></h1>
   <div class="lanes">
     <a class="lane lane-t" href="#tunel">
-      <span class="lane-name">Mycí tunel</span>
-      <span class="lane-what">Auto umyje linka s obsluhou</span>
-      <span class="lane-when">Po–Pá 7:30–17:00, v zimě 8:00–16:30. <span class="nw">So od 8:00.</span></span>
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v30M7 22l13 13 13-13"/></svg>
+      <span class="lane-photo"><img src="assets/auto-640.webp" srcset="assets/auto-640.webp 640w, assets/auto-980.webp 980w" sizes="(min-width:760px) 560px, 100vw" width="980" height="745" alt="Auto na dopravníku mycího tunelu mezi modrými textilními kartáči" fetchpriority="high"><small>Ilustrační foto</small></span>
+      <span class="lane-text">
+        <span class="lane-name">Mycí tunel</span>
+        <span class="lane-what">Auto umyje linka s obsluhou</span>
+        <span class="lane-when"><span>Po–Pá 7:30–17:00 <span class="nw">(v zimě 8:00–16:30)</span></span><span>So od 8:00, konec si ověřte</span><b>Neděle a svátky zavřeno</b></span>
+        <span class="lane-go">Programy a rozměry</span>
+      </span>
     </a>
     <a class="lane lane-b" href="#boxy">
-      <span class="lane-name">Samoobslužné boxy</span>
-      <span class="lane-what">Myjete si sami</span>
-      <span class="lane-when">Otevřeno nonstop</span>
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v30M7 22l13 13 13-13"/></svg>
+      <span class="lane-photo"><img src="assets/box-640.webp" srcset="assets/box-640.webp 640w, assets/box-980.webp 980w, assets/box-1300.webp 1300w" sizes="(min-width:760px) 560px, 100vw" width="1300" height="754" alt="Ruce s vysokotlakou pistolí oplachují auto v samoobslužném boxu"><small>Ilustrační foto</small></span>
+      <span class="lane-text">
+        <span class="lane-name">Samoobslužné boxy</span>
+        <span class="lane-what">Myjete si sami</span>
+        <span class="lane-when"><b>Nonstop, i v neděli</b></span>
+        <span class="lane-go">Co je v areálu</span>
+      </span>
     </a>
   </div>
   <a class="where" href="#cesta"><span>17. listopadu 2365, Místek</span><b>Jak se tam dostat</b></a>
@@ -49,96 +52,115 @@
 
 <section class="tunnel" id="tunel">
   <div class="wrap">
-    <div class="intro">
-      <h2>Mycí tunel</h2>
-      <p>Textilní mikrovlákna, individuální předmytí a obsluha. V předmytí mohou být dvě auta najednou.</p>
-      <dl class="hours">
-        <div><dt>Pondělí–pátek</dt><dd>7:30–17:00<br><small>v zimním čase 8:00–16:30</small></dd></div>
-        <div><dt>Sobota</dt><dd>od 8:00<br><small>Konec sobotního provozu si ověřte telefonicky.</small></dd></div>
-        <div><dt>Neděle, svátky</dt><dd>zavřeno<br><small>také 24.–26. 12., 31.&nbsp;12. a&nbsp;1.&nbsp;1.</small></dd></div>
-      </dl>
+    <div class="split">
+      <div class="intro">
+        <h2>Mycí tunel</h2>
+        <p>Auto nejdřív projde individuálním předmytím, pak ho umyjí textilní mikrovlákna. V předmytí mohou být dvě auta najednou.</p>
+        <dl class="hours">
+          <div><dt>Pondělí–pátek</dt><dd>7:30–17:00<small>v zimním čase 8:00–16:30</small></dd></div>
+          <div><dt>Sobota</dt><dd>od 8:00<small>konec ověřte: <a href="tel:+420731299222">731 299 222</a></small></dd></div>
+          <div class="closed"><dt>Neděle, svátky</dt><dd>zavřeno<small>také 24.–26.&nbsp;12., 31.&nbsp;12. a&nbsp;1.&nbsp;1.</small></dd></div>
+        </dl>
+      </div>
+      <figure class="side"><img src="assets/vjezd-700.webp" srcset="assets/vjezd-700.webp 700w, assets/vjezd-1270.webp 1270w" sizes="(min-width:900px) 540px, 100vw" width="1270" height="953" loading="lazy" alt="Pohled od vjezdu do mycího tunelu: dopravník a modré textilní kartáče"><figcaption>Ilustrační foto: vjezd do tunelu jiné myčky</figcaption></figure>
     </div>
-    <figure class="side"><img src="assets/tunel-700.webp" srcset="assets/tunel-700.webp 700w, assets/tunel-1400.webp 1400w" sizes="(min-width:900px) 36vw, 100vw" width="1400" height="932" loading="lazy" alt="Textilní pásy mycí linky nad autem"><figcaption>Ilustrační foto</figcaption></figure>
-  </div>
 
-  <div class="wrap programs" id="programy">
-    <h3>Tři programy: co který přidává</h3>
-    <ol class="names"><li><b aria-hidden="true">1</b> Standard</li><li><b aria-hidden="true">2</b> Péče o lak</li><li><b aria-hidden="true">3</b> Ochrana (protective)</li></ol>
-    <div class="pick" role="group" aria-label="Zvýraznit rozdíl mezi programy" hidden>
-      <span>Zvýraznit, co navíc má</span>
-      <button type="button" data-a="1" data-b="2" aria-pressed="false">2 proti 1</button>
-      <button type="button" data-a="2" data-b="3" aria-pressed="false">3 proti 2</button>
-      <button type="button" data-a="1" data-b="3" aria-pressed="false">3 proti 1</button>
+    <div class="programs" id="programy">
+      <h3>Co dostanete v programech 1, 2 a 3</h3>
+      <div class="pick" role="group" aria-label="Porovnat dva programy" hidden>
+        <button type="button" data-a="1" data-b="2" aria-pressed="false"><b>2 proti 1</b><span>Péče o lak proti Standardu</span></button>
+        <button type="button" data-a="2" data-b="3" aria-pressed="false"><b>3 proti 2</b><span>Ochrana proti Péči o lak</span></button>
+        <button type="button" data-a="1" data-b="3" aria-pressed="false"><b>3 proti 1</b><span>Ochrana proti Standardu</span></button>
+        <button type="button" class="all" data-all aria-pressed="true"><b>Vše</b><span>bez porovnání</span></button>
+      </div>
+      <div class="result">
+        <div class="diff" aria-live="polite"></div>
+        <p class="same" hidden></p>
+      </div>
+      <table class="cmp"><caption class="sr">Co obsahují programy mycího tunelu</caption><colgroup><col class="op"><col><col><col></colgroup><thead><tr><th scope="col">Úkon</th><th scope="col" data-p="1"><b>1</b><span>Standard</span></th><th scope="col" data-p="2"><b>2</b><span>Péče o lak</span></th><th scope="col" data-p="3"><b>3</b><span>Ochrana</span></th></tr></thead><tbody><tr data-in="123"><th scope="row">Mytí mikrovlákny</th><td data-p="1"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="123"><th scope="row">Mytí chemií</th><td data-p="1"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Chemie na disky</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Vysokotlaké mytí disků</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Mytí aktivní pěnou</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Vysokotlaké mytí</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Vosk</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Ochranný přípravek (protektiv)</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Sušení</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23" class="addon"><th scope="row">Mytí podvozku</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><span class="paid">příplatek</span></td><td data-p="3"><span class="paid">příplatek</span></td></tr></tbody></table>
+      <p class="note">Program 1 v ceníku provozovatele sušení neuvádí. Aktuální ceny a příplatek za podvozek najdete v <a href="http://www.armacarwash.cz/myci-programy/" rel="noopener">ceníku na webu provozovatele</a>.</p>
+      <p class="back"><a href="#cesta">Vybráno? Ukázat cestu</a> <a href="#boxy">Raději box</a></p>
     </div>
-    <p class="diff" aria-live="polite"></p>
-    <table class="cmp"><caption class="sr">Co obsahují programy mycího tunelu</caption><thead><tr><th scope="col">Úkon</th><th scope="col" data-p="1"><b>1</b><span class="sr">Standard</span></th><th scope="col" data-p="2"><b>2</b><span class="sr">Péče o lak</span></th><th scope="col" data-p="3"><b>3</b><span class="sr">Ochrana (protective)</span></th></tr></thead><tbody><tr data-in="123"><th scope="row">Mytí mikrovlákny</th><td data-p="1"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="123"><th scope="row">Mytí chemií</th><td data-p="1"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Chemie na disky</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Vysokotlaké mytí disků</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Mytí aktivní pěnou</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Vysokotlaké mytí</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Vosk</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="3"><th scope="row">Ochranný přípravek (protektiv)</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23"><th scope="row">Sušení</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr><tr data-in="23" class="addon"><th scope="row">Mytí podvozku za příplatek</th><td data-p="1"><i class="no" aria-hidden="true"></i><span class="sr">ne</span></td><td data-p="2"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td><td data-p="3"><i class="yes" aria-hidden="true"></i><span class="sr">ano</span></td></tr></tbody></table>
-    <p class="note">Program 1 sušení v seznamu provozovatele nemá. Ceny tu neuvádíme, najdete je v <a href="http://www.armacarwash.cz/myci-programy/" rel="noopener">ceníku na webu provozovatele</a>.</p>
-    <p class="back"><a href="#cesta">Vybráno? Ukázat cestu</a> <a href="#boxy">Raději box</a></p>
-  </div>
 
-  <div class="wrap limits">
-    <div>
-      <h3>Vejde se vaše auto do tunelu?</h3>
-      <dl>
-        <div><dt>Šířka nejvýše</dt><dd>200 cm</dd></div>
-        <div><dt>Výška nejvýše</dt><dd>200 cm</dd></div>
-        <div><dt>Světlá výška nejméně</dt><dd>12 cm</dd></div>
-        <div><dt>Šířka pneumatiky nejvýše</dt><dd>30 cm</dd></div>
-      </dl>
-      <p>Máte nezvyklá kola nebo pneumatiky, spoiler či jinou úpravu? Zeptejte se před mytím obsluhy.</p>
+    <div class="limits">
+      <div>
+        <h3>Vejde se vaše auto do tunelu?</h3>
+        <dl>
+          <div><dt>Šířka nejvýše</dt><dd>200 cm</dd></div>
+          <div><dt>Výška nejvýše</dt><dd>200 cm</dd></div>
+          <div><dt>Světlá výška nejméně</dt><dd>12 cm</dd></div>
+          <div><dt>Šířka pneumatiky nejvýše</dt><dd>30 cm</dd></div>
+        </dl>
+        <p>Splněné rozměry samy průjezd nezaručují. Máte nezvyklá kola nebo pneumatiky, spoiler či jinou úpravu? Zeptejte se před mytím obsluhy.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 360 320" role="img" aria-label="Schéma auta zepředu: šířka nejvýše 200 cm, výška nejvýše 200 cm, světlá výška nejméně 12 cm, šířka pneumatiky nejvýše 30 cm">
+          <path class="ground" d="M20 260H340"/>
+          <g class="car">
+            <rect class="tyre" x="72" y="196" width="44" height="64" rx="7"/><rect class="tyre" x="214" y="196" width="44" height="64" rx="7"/>
+            <path class="body" d="M60 225V164q0-22 22-28l24-62q5-12 18-12h82q13 0 18 12l24 62q22 6 22 28v61Z"/>
+            <path class="glass" d="M99 134l19-50q2-6 9-6h76q7 0 9 6l19 50Z"/>
+            <rect class="lamp" x="76" y="160" width="36" height="15" rx="7"/><rect class="lamp" x="218" y="160" width="36" height="15" rx="7"/>
+            <rect class="plate" x="135" y="190" width="60" height="16" rx="2"/>
+          </g>
+          <g class="ext"><path d="M60 158V22M270 158V22M213 62H322M72 264V292M116 264V292M134 225H170"/></g>
+          <g class="dim">
+            <path d="M60 30H270M312 62V260M150 225V260M72 284H116"/>
+            <path class="tip" d="M60 30l11-5v10ZM270 30l-11-5v10ZM312 62l-5 11h10ZM312 260l-5-11h10ZM150 225l-4 9h8ZM150 260l-4-9h8ZM72 284l10-4.5v9ZM116 284l-10-4.5v9Z"/>
+          </g>
+          <g class="txt"><text x="165" y="20">200 cm</text><text x="332" y="161" transform="rotate(90 332 161)">200 cm</text><text x="159" y="249" class="s">12 cm</text><text x="94" y="312">30 cm</text></g>
+        </svg>
+        <figcaption>Schéma, není v měřítku.</figcaption>
+      </figure>
     </div>
-    <svg viewBox="0 0 320 270" role="img" aria-label="Nákres auta zepředu: šířka 200 cm, výška 200 cm, světlá výška 12 cm, pneumatika 30 cm">
-      <g class="car"><path d="M62 128l22-52q4-10 16-10h96q12 0 16 10l22 52q18 4 18 22v50H44v-50q0-18 18-22z"/><path class="glass" d="M84 124l17-42h94l17 42z"/><rect x="62" y="196" width="40" height="30" rx="5"/><rect x="194" y="196" width="40" height="30" rx="5"/><circle cx="74" cy="164" r="12"/><circle cx="222" cy="164" r="12"/></g>
-      <g class="dim"><path d="M44 34h208M44 24v20M252 24v20M286 66v160M276 66h20M276 226h20M148 200v26M62 244h40M62 236v16M102 236v16M20 226h256"/></g>
-      <g class="txt"><text x="148" y="22">200 cm</text><text x="302" y="146" transform="rotate(90 302 146)">200 cm</text><text x="148" y="246">12 cm</text><text x="82" y="268">30 cm</text></g>
-    </svg>
   </div>
 </section>
 
 <section class="boxes" id="boxy">
-  <div class="wrap">
-    <figure class="side"><img src="assets/box-700.webp" srcset="assets/box-700.webp 700w, assets/box-1400.webp 1400w" sizes="(min-width:900px) 36vw, 100vw" width="1400" height="933" loading="lazy" alt="Auto v mycím boxu zahalené vodní mlhou při ručním oplachu"><figcaption>Ilustrační foto</figcaption></figure>
+  <div class="wrap split">
     <div class="intro">
       <h2>Samoobslužné boxy</h2>
       <p class="big">4 boxy, otevřeno nonstop</p>
-      <p>Auto si umyjete sami. Nonstop režim platí pro boxy, ne pro mycí tunel.</p>
+      <p>Auto si umyjete sami, kdykoli. Nonstop režim platí pro boxy, ne pro mycí tunel.</p>
       <p class="back"><a href="#cesta">Ukázat cestu</a> <a href="#programy">Porovnat programy tunelu</a></p>
     </div>
-  </div>
-</section>
-
-<section class="also">
-  <div class="wrap">
-    <h2>V areálu také</h2>
-    <ul>
-      <li>Vysavače a pračka na koberce na žetony</li>
-      <li>Umytí podběhů od bahna</li>
-      <li>Platba kartou CCS</li>
-      <li>Příslušenství a autochemie k prodeji</li>
-    </ul>
+    <div class="also">
+      <h3>V areálu také</h3>
+      <ul>
+        <li>Vysavače a pračka na koberce na žetony</li>
+        <li>Umytí podběhů od bahna</li>
+        <li>Platba kartou CCS</li>
+        <li>Prodej příslušenství a autochemie</li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <section class="route" id="cesta">
   <div class="wrap">
     <h2>Cesta k myčce</h2>
-    <p class="addr" id="adresa">17. listopadu 2365<br>738 01 Frýdek-Místek, Místek</p>
-    <div class="actions">
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=ARMA+Car+Wash+17.+listopadu+2365+Fr%C3%BDdek-M%C3%ADstek" rel="noopener">Otevřít v Mapách Google</a>
-      <button class="btn alt" type="button" data-copy="17. listopadu 2365, 738 01 Frýdek-Místek, Místek" hidden>Zkopírovat adresu</button>
+    <div class="sign">
+      <svg class="turn" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 44V24q0-8 8-8h18M29 6l11 10-11 10"/></svg>
+      <p class="addr" id="adresa">17. listopadu 2365<br><span>738 01 Frýdek-Místek – Místek</span></p>
+      <div class="actions">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=ARMA+Car+Wash+17.+listopadu+2365+Fr%C3%BDdek-M%C3%ADstek" rel="noopener">Otevřít v Mapách Google</a>
+        <button class="btn alt" type="button" data-copy="17. listopadu 2365, 738 01 Frýdek-Místek – Místek" hidden>Zkopírovat adresu</button>
+      </div>
+      <p class="status" role="status"></p>
     </div>
-    <p class="status" role="status"></p>
-    <p class="contact">Telefon <a href="tel:+420731299222">731 299 222</a><br>E-mail <a href="mailto:arma@armacarwash.cz">arma@armacarwash.cz</a></p>
+    <div class="before">
+      <p><b>Tunel</b><span>Otevřeno Po–Pá a v sobotu. V neděli a o svátcích zavřeno.</span><a href="#tunel">Celá otevírací doba</a></p>
+      <p><b>Boxy</b><span>Nonstop.</span></p>
+      <p><b>Dotaz před cestou</b><a class="tel" href="tel:+420731299222">731 299 222</a><a href="mailto:arma@armacarwash.cz">arma@<wbr>armacarwash.cz</a></p>
+    </div>
     <p class="back"><a href="#vyber">Zpět na výběr mytí</a></p>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Nic neodesílá a neměří návštěvnost. Údaje zkontrolovány 1.&nbsp;1.&nbsp;2027 podle webu a inzerce provozovatele ARMA WASH s.r.o., IČO 26830094.</p>
-    <p><a href="http://www.armacarwash.cz/" rel="noopener">Původní web firmy (jen http)</a>. Fotografie jsou ilustrační a neukazují tuto myčku (autoři: Brian Lundquist, Tim Mossholder, Jan Kopřiva, <a href="kredity.html">kredity</a>).</p>
-  </div>
+<footer class="wrap">
+  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Údaje k&nbsp;1.&nbsp;1.&nbsp;2027 z&nbsp;<a href="http://www.armacarwash.cz/" rel="noopener">webu firmy (jen http)</a> a inzerce provozovatele ARMA WASH s.r.o., IČO 26830094.</p>
+  <p>Fotografie jsou ilustrační a neukazují tuto myčku. Autoři: CurranH (volné dílo), Hydro (CC BY-SA 4.0), Jacek Halicki (CC BY-SA 4.0); <a href="kredity.html">licence a úpravy</a>.</p>
 </footer>
 <script src="app.js" defer></script>
 </body>

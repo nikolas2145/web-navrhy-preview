@@ -4,13 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <meta name="robots" content="noindex, nofollow">
-<title>Servis a opravy v Horní Suché – LPG Havířov (nezávislý návrh)</title>
-<meta name="description" content="Koncept webu: autoservis a servisní dotazy k LPG v Horní Suché u Havířova. Není to oficiální web firmy.">
+<title>Autoservis a LPG servis v Horní Suché u Havířova (nezávislý návrh)</title>
+<meta name="description" content="Koncept webu: služby autoservisu a dotazy k autu na LPG v Horní Suché u Havířova. Není to oficiální web firmy.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nezávislý návrh: LPG Havířov – vyplatí se přestavba?">
-<meta property="og:description" content="Koncept, ne oficiální web. Výpočet úspory s viditelnými předpoklady a dílna v Horní Suché.">
-<meta property="og:image" content="https://nikolas2145.github.io/web-navrhy-preview/business-008/assets/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230B6E58'/%3E%3Cpath d='M3 6h10M3 10h10' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Koncept: autoservis v Horní Suché u Havířova">
+<meta property="og:description" content="Nezávislý návrh, ne oficiální web. Služby dílny, co si připravit k závadě na LPG a kam přijet.">
+<meta property="og:url" content="https://nikolas2145.github.io/web-navrhy-preview/business-008/servis.html">
+<meta property="og:image" content="https://nikolas2145.github.io/web-navrhy-preview/business-008/assets/og-servis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#121c2e">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/archivo-latin-ext-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -18,45 +23,62 @@
 <body>
 <p class="concept">Nezávislý návrh. Toto není oficiální web firmy.</p>
 <header class="top wrap">
-  <a class="brand" href="./"><b>LPG Havířov</b> <span>Roman Lacko</span></a>
-  <nav aria-label="Hlavní"><a href="servis.html" aria-current="page">Servis</a><a href="./#dilna">Dílna</a></nav>
+  <a class="brand" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M16 1l13 7.5v15L16 31 3 23.5v-15L16 1zm0 7.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15z"/><circle cx="16" cy="16" r="3.5" fill="currentColor"/></svg><span><b>LPG Havířov</b><small>Roman Lacko, dílna v Horní Suché</small></span></a>
+  <nav aria-label="Hlavní"><a href="./#kalkulacka">Kalkulačka</a><a href="servis.html" aria-current="page">Servis</a><a href="./#kde">Kde jsme</a></nav>
 </header>
 
-<main class="service wrap">
-<h1>Autoservis <span class="nw">v&nbsp;Horní&nbsp;Suché</span></h1>
-<p class="lead">Dílna Romana Lacka opravuje všechny značky a montuje LPG. Kalkulačku tady nepotřebujete, stačí zavolat.</p>
-<p class="call"><a href="tel:+420605184514">Zavolat 605 184 514</a></p>
-<div class="cols">
-  <section>
-    <h2>Co dílna uvádí</h2>
-    <ul>
-      <li>Opravy a rychlý servis všech značek</li>
-      <li>Diagnostika</li>
-      <li>Výměna oleje</li>
-      <li>Servisní a sezónní prohlídky</li>
-      <li>Zajištění STK a emisí</li>
-    </ul>
-    <p>Cenu oprav firma stanovuje podle rozsahu práce.</p>
-  </section>
-  <section>
-    <h2>Už jezdíte na LPG?</h2>
-    <p>Zavolejte a zeptejte se, jestli dílna vaši závadu nebo prohlídku plynové sestavy udělá. Po ruce mějte:</p>
+<main class="service">
+<section class="s-hero wrap">
+  <div>
+    <h1>Autoservis <span class="nw">v Horní Suché</span></h1>
+    <p class="lead">Opravy všech značek a přestavby na LPG. Zavolejte a domluvte se.</p>
+    <p class="call"><a href="tel:+420605184514">Zavolat 605 184 514</a></p>
+  </div>
+  <figure><img src="assets/prepinac-1200.webp" srcset="assets/prepinac-600.webp 600w, assets/prepinac-1200.webp 1200w" sizes="(min-width:900px) 520px, 100vw" width="1200" height="946" alt="Přepínač benzin a LPG s kontrolkami stavu nádrže na palubní desce"><figcaption>Přepínač paliva u auta na LPG. Ilustrační foto</figcaption></figure>
+</section>
+<section class="gas" aria-labelledby="gas-h">
+  <div class="wrap">
+    <div><h2 id="gas-h">Už jezdíte na LPG?</h2>
+    <p>Zavolejte a ověřte si, že dílna vaši závadu nebo prohlídku plynové sestavy udělá.</p></div>
+    <div><p>Po ruce mějte:</p>
     <ul>
       <li>značku, model a rok výroby auta</li>
       <li>značku plynové sady, pokud ji znáte</li>
-      <li>co auto dělá, kdy to začalo a jestli i na benzin</li>
-    </ul>
-  </section>
-</div>
-<section class="where">
-  <h2>Kam přijet</h2>
-  <address>Volontérská 386/12, 735 35 Horní Suchá</address>
-  <p class="acts"><a href="https://www.google.com/maps/search/?api=1&amp;query=Volont%C3%A9rsk%C3%A1+386%2F12+Horn%C3%AD+Such%C3%A1" rel="noopener">Otevřít v Mapách Google</a> <a href="mailto:lpghavirov@email.cz">lpghavirov@email.cz</a> <a href="./">Zpět ke kalkulačce</a></p>
+      <li>co auto dělá, od kdy a jestli to dělá i na benzin</li>
+    </ul></div>
+  </div>
+</section>
+<section class="wrap services" aria-labelledby="sv-h">
+  <h2 id="sv-h">Služby dílny</h2>
+  <ul>
+    <li>Opravy a rychlý servis všech značek</li>
+    <li>Diagnostika</li>
+    <li>Výměna oleje</li>
+    <li>Servisní a sezónní prohlídky</li>
+    <li>Zajištění STK a emisí</li>
+  </ul>
+  <p>Cena opravy se stanovuje podle rozsahu práce.</p>
+</section>
+<section class="sign" id="kde" aria-labelledby="kde-h">
+  <div class="wrap">
+    <div>
+      <h2 id="kde-h">Kam přijet</h2>
+      <address>Volontérská 386/12<br>735 35 Horní Suchá</address>
+      <p class="map"><a href="https://www.google.com/maps/search/?api=1&amp;query=Volont%C3%A9rsk%C3%A1+386%2F12+Horn%C3%AD+Such%C3%A1" rel="noopener">Otevřít trasu v Mapách Google</a></p>
+    </div>
+    <div class="reach">
+      <p>Roman Lacko</p>
+      <p class="big"><a href="tel:+420605184514">605 184 514</a></p>
+      <p><a href="mailto:lpghavirov@email.cz">lpghavirov@email.cz</a></p>
+      <p class="svc">Přemýšlíte o přestavbě? <a href="./#kalkulacka">Spočítat palivo na LPG</a></p>
+    </div>
+  </div>
 </section>
 </main>
 <footer class="wrap">
-  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Nic neodesílá a neměří návštěvnost. Údaje zkontrolovány 1.&nbsp;1.&nbsp;2027 podle webu firmy Roman Lacko, IČO 76198294.</p>
-  <p><a href="https://www.lpghavirov.cz/" rel="noopener">Původní web firmy</a>. Fotografie jsou ilustrační (autoři: Dextar Studio, <a href="kredity.html">kredity</a>).</p>
+  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b></p>
+  <p>Údaje podle <a href="https://www.lpghavirov.cz/" rel="noopener">webu firmy</a>, stav k 1.&nbsp;1.&nbsp;2027. IČO 76198294.</p>
+  <p>Ilustrační fotografie: Rudolf Stricker, Dennis Schoone, LPGPARTS. <a href="kredity.html">Licence a kredity</a></p>
 </footer>
 </body>
 </html>

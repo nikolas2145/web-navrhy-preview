@@ -4,13 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
 <meta name="robots" content="noindex, nofollow">
-<title>LPG Havířov – kalkulačka přestavby a dílna v Horní Suché (nezávislý návrh)</title>
-<meta name="description" content="Koncept webu: spočítejte si rozdíl mezi benzinem a LPG, připravte si dotaz a najděte dílnu v Horní Suché. Není to oficiální web firmy.">
+<title>LPG Havířov: přestavba a servis v Horní Suché (nezávislý návrh)</title>
+<meta name="description" content="Koncept webu: porovnejte palivo na benzin a LPG, připravte si dotaz a najděte dílnu v Horní Suché u Havířova. Není to oficiální web firmy.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nezávislý návrh: LPG Havířov – vyplatí se přestavba?">
-<meta property="og:description" content="Koncept, ne oficiální web. Výpočet úspory s viditelnými předpoklady a dílna v Horní Suché.">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Koncept: LPG Havířov, kolik ušetří přestavba?">
+<meta property="og:description" content="Nezávislý návrh, ne oficiální web. Palivo na benzin a na LPG vedle sebe, dílna v Horní Suché.">
+<meta property="og:url" content="https://nikolas2145.github.io/web-navrhy-preview/business-008/">
 <meta property="og:image" content="https://nikolas2145.github.io/web-navrhy-preview/business-008/assets/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230B6E58'/%3E%3Cpath d='M3 6h10M3 10h10' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#121c2e">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/archivo-latin-ext-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -19,141 +24,168 @@
 <a class="skip" href="#kalkulacka">Přeskočit na kalkulačku</a>
 <p class="concept">Nezávislý návrh. Toto není oficiální web firmy.</p>
 <header class="top wrap">
-  <a class="brand" href="./"><b>LPG Havířov</b> <span>Roman Lacko</span></a>
-  <nav aria-label="Hlavní"><a href="servis.html">Servis</a><a href="#dilna">Dílna</a></nav>
+  <a class="brand" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M16 1l13 7.5v15L16 31 3 23.5v-15L16 1zm0 7.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15z"/><circle cx="16" cy="16" r="3.5" fill="currentColor"/></svg><span><b>LPG Havířov</b><small>Roman Lacko, dílna v Horní Suché</small></span></a>
+  <nav aria-label="Hlavní"><a href="#kalkulacka">Kalkulačka</a><a href="servis.html">Servis</a><a href="#kde">Kde jsme</a></nav>
 </header>
 
 <main>
-<section class="start wrap">
-  <h1>Přestavba na LPG <span class="nw">v&nbsp;Horní Suché</span> <span class="nw">u&nbsp;Havířova</span></h1>
-  <p>Nejdřív si spočítejte, jestli se vám při vašem nájezdu vyplatí.</p>
-  <div class="choice">
-    <a href="#kalkulacka" class="pri">Zvažuji přestavbu<small>spočítat rozdíl v palivu</small></a>
-    <a href="servis.html">Hledám servis<small>mám LPG nebo jiné auto k opravě</small></a>
-  </div>
-</section>
-
-<section class="calc" id="kalkulacka" aria-labelledby="calc-h">
-  <div class="wrap">
-    <h2 id="calc-h">Benzin a LPG vedle sebe</h2>
-    <p class="model-note">Předvyplněná čísla jsou <strong>modelová</strong>. Nejsou to ceník firmy ani dnešní ceny u stojanu. Přepište je svými.</p>
-    <noscript><p class="state">Bez JavaScriptu kalkulačka nepočítá. Vzorec najdete níže pod „Jak počítáme“.</p></noscript>
-
-    <div class="sheet">
-      <p class="live" aria-hidden="true"></p>
-      <form id="f" autocomplete="off" novalidate>
-        <fieldset>
-          <legend>Jak jezdíte</legend>
-          <label>Nájezd za měsíc<span class="in"><input name="km" inputmode="decimal" value="1200"><i>km</i></span></label>
-        </fieldset>
-        <fieldset class="pb">
-          <legend>Dnes na benzin</legend>
-          <label>Spotřeba benzinu<span class="in"><input name="pb_use" inputmode="decimal" value="7,5"><i>l/100 km</i></span></label>
-          <label>Cena benzinu<span class="in"><input name="pb_price" inputmode="decimal" value="36,90"><i>Kč/l</i></span></label>
-        </fieldset>
-        <fieldset class="lpg">
-          <legend>Po přestavbě</legend>
-          <label>Očekávaná spotřeba LPG<span class="in"><input name="lpg_use" inputmode="decimal" value="9,0"><i>l/100 km</i></span></label>
-          <label>Cena LPG<span class="in"><input name="lpg_price" inputmode="decimal" value="17,90"><i>Kč/l</i></span></label>
-          <label>Benzin, který auto spotřebuje dál<span class="in"><input name="pb_rest" inputmode="decimal" value="0" aria-describedby="rest-help"><i>l/100 km</i></span></label>
-          <p class="help" id="rest-help">U motorů s přímým vstřikováním (TSI, TFSI) servis uvádí, že se benzin spotřebovává dál, zpravidla kolem 20&nbsp;% spotřeby LPG.</p>
-        </fieldset>
-        <fieldset>
-          <legend>Jednorázově</legend>
-          <label>Cena přestavby<span class="in"><input name="install" inputmode="decimal" value="30000" aria-describedby="price-help"><i>Kč</i></span></label>
-          <p class="help" id="price-help">Cenu pro svůj motor si potvrďte u servisu. Orientačně viz <a href="https://www.lpghavirov.cz/cenik.html" rel="noopener">ceník na webu firmy</a>.</p>
-        </fieldset>
-      </form>
-
-      <div class="result">
-        <h3>Výsledek</h3>
-        <p class="state" id="state" role="status"></p>
-        <div id="out" hidden>
-          <table>
-            <caption>Palivo za měsíc</caption>
-            <thead><tr><th scope="col"><span class="sr">Položka</span></th><th scope="col" class="pb">Benzin</th><th scope="col" class="lpg">LPG</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Litry LPG</th><td>0&nbsp;l</td><td id="l-lpg"></td></tr>
-              <tr><th scope="row">Litry benzinu</th><td id="l-pb"></td><td id="l-rest"></td></tr>
-              <tr class="total"><th scope="row">Kč za palivo</th><td id="c-pb"></td><td id="c-lpg"></td></tr>
-            </tbody>
-          </table>
-          <dl class="sum">
-            <div><dt id="dm-t">Rozdíl za měsíc</dt><dd id="d-month"></dd></div>
-            <div><dt id="dy-t">Rozdíl za rok</dt><dd id="d-year"></dd></div>
-          </dl>
-          <div class="payback">
-            <p>Návratnost přestavby <strong id="pay"></strong></p>
-            <div class="ruler" aria-hidden="true"><span id="bar"></span></div>
-            <div class="scale" aria-hidden="true"><i>0</i><i>1 rok</i><i>2</i><i>3</i><i>4</i><i>5 let</i></div>
-          </div>
-        </div>
-        <p class="caveat">Orientační srovnání jen za palivo. Nezahrnuje servis, revize ani jiné náklady a neříká, že je váš motor k přestavbě vhodný.</p>
-        <p class="acts"><a href="#dotaz">Co poslat servisu</a></p>
+<section class="calc" id="kalkulacka" aria-labelledby="h1">
+  <div class="livewrap" aria-hidden="true"><p class="live"></p></div>
+  <div class="wrap hero">
+    <div class="intro">
+      <h1 id="h1">Přestavba na LPG <span class="nw">v Horní Suché</span> <span class="nw">u Havířova</span></h1>
+      <div class="choice">
+        <a href="#spocitat" class="pri">Zvažuji přestavbu</a>
+        <a href="servis.html">Hledám servis</a>
       </div>
+      <figure class="doors">
+        <picture><source media="(max-width:899px)" srcset="assets/dvirka-sirka-800.webp 800w, assets/dvirka-sirka-1600.webp 1600w" sizes="100vw" width="1600" height="783"><img src="assets/dvirka-1200.webp" srcset="assets/dvirka-600.webp 600w, assets/dvirka-1200.webp 1200w" sizes="520px" width="1200" height="935" alt="Otevřená dvířka nádrže: uzávěr benzinu a vedle něj mosazný plnicí ventil LPG"></picture>
+        <figcaption>Benzin i LPG pod jedněmi dvířky <small>Ilustrační foto</small></figcaption>
+      </figure>
     </div>
 
-    <details class="how">
-      <summary>Jak počítáme</summary>
-      <p>Benzin dnes: km ÷ 100 × spotřeba benzinu × cena benzinu.</p>
-      <p>Po přestavbě: km ÷ 100 × (spotřeba LPG × cena LPG + zbylá spotřeba benzinu × cena benzinu).</p>
-      <p>Návratnost: cena přestavby ÷ měsíční úspora. Zaokrouhlujeme až při zobrazení. Vše se počítá ve vašem prohlížeči a nikam se neukládá.</p>
-    </details>
+    <div class="result" id="spocitat">
+      <div class="rhead"><h2>Palivo za měsíc</h2><p class="source" id="source">Modelový příklad</p></div>
+      <div class="km"><div class="field"><label>Kolik km měsíčně najedete <span class="in"><input name="km" inputmode="decimal" value="1 200" aria-describedby="err-km" form="f"><i aria-hidden="true">km</i></span></label>
+<p class="err" id="err-km" hidden></p></div></div>
+      <noscript><p class="state">Kalkulačka potřebuje JavaScript. Bez něj počítejte podle vzorce pod nadpisem „Jak počítáme“ níže.</p></noscript>
+      <p class="state" id="state"></p>
+      <div id="out" hidden>
+        <p class="assumed">Počítáno s cenami: <span id="assumed" data-v></span> <a href="#cisla">Upravit</a></p>
+        <dl class="sum">
+          <div class="month"><dt id="dm-t" data-v></dt><dd id="d-month" data-v></dd></div>
+          <div><dt id="dy-t" data-v></dt><dd id="d-year" data-v></dd></div>
+        </dl>
+        <div class="chart" aria-hidden="true">
+          <div class="col"><b id="v-before" data-v></b><div class="plot"><i class="gap" id="g-before" data-h></i><em class="diff" id="df-before" data-v></em><i class="seg pb" id="h-pb" data-h></i></div><span>Dnes na benzin</span><small id="s-before" data-v></small></div>
+          <div class="col"><b id="v-after" data-v></b><div class="plot"><i class="gap" id="g-after" data-h></i><em class="diff" id="df-after" data-v></em><i class="seg rest" id="h-rest" data-h></i><i class="seg lpg" id="h-lpg" data-h></i></div><span>Po přestavbě</span><small id="s-after" data-v></small><small id="s-rest" data-v></small></div>
+        </div>
+        <div class="payback">
+          <p>Návratnost přestavby <strong id="pay" data-v></strong></p>
+          <div id="axis" aria-hidden="true"><div class="ruler"><span id="rule"></span></div><div class="scale"><i>0</i><i>1 rok</i><i>2</i><i>3</i><i>4</i><i>5 let</i></div></div>
+          <p class="help" id="pay-note" data-v></p>
+        </div>
+      </div>
+      <p class="caveat">Porovnává jen palivo, bez revizí, údržby a dalších nákladů. Neříká, že je váš motor k přestavbě vhodný.</p>
+      <p class="acts"><a href="#cisla">Upravit ceny a spotřebu</a><a href="#dotaz">Připravit dotaz</a></p>
+      <p class="sr" id="announce" role="status"></p>
+    </div>
+  </div>
+
+  <div class="wrap numbers" id="cisla">
+    <div class="numhead">
+      <h2>Vaše ceny a spotřeba</h2>
+      <p>Předvyplněná čísla jsou jen příklad, ne ceník ani dnešní ceny u stojanu. Přepište je svými.</p>
+      <button type="button" class="ghost" id="reset" hidden>Obnovit modelový příklad</button>
+    </div>
+    <form id="f" autocomplete="off" novalidate>
+      <fieldset class="f-pb"><legend>Dnes na benzin</legend>
+        <div class="field"><label>Spotřeba benzinu <span class="in"><input name="pb_use" inputmode="decimal" value="7,5" aria-describedby="err-pb_use"><i aria-hidden="true">l/100 km</i></span></label>
+<p class="err" id="err-pb_use" hidden></p></div>
+        <div class="field"><label>Cena benzinu <span class="in"><input name="pb_price" inputmode="decimal" value="36,90" aria-describedby="err-pb_price"><i aria-hidden="true">Kč/l</i></span></label>
+<p class="err" id="err-pb_price" hidden></p></div>
+      </fieldset>
+      <fieldset class="f-lpg"><legend>Po přestavbě</legend>
+        <div class="field"><label>Očekávaná spotřeba LPG <span class="in"><input name="lpg_use" inputmode="decimal" value="9,0" aria-describedby="err-lpg_use"><i aria-hidden="true">l/100 km</i></span></label>
+<p class="err" id="err-lpg_use" hidden></p></div>
+        <div class="field"><label>Cena LPG <span class="in"><input name="lpg_price" inputmode="decimal" value="17,90" aria-describedby="err-lpg_price"><i aria-hidden="true">Kč/l</i></span></label>
+<p class="err" id="err-lpg_price" hidden></p></div>
+        <div class="field"><label>Benzin, který auto spotřebuje dál <span class="in"><input name="pb_rest" inputmode="decimal" value="0" aria-describedby="err-pb_rest rest-help"><i aria-hidden="true">l/100 km</i></span></label>
+<p class="err" id="err-pb_rest" hidden></p></div>
+        <p class="help" id="rest-help">Motory s přímým vstřikováním (TSI, TFSI) spalují benzin i při jízdě na LPG, zpravidla kolem 20&nbsp;% spotřeby LPG.</p>
+      </fieldset>
+      <fieldset class="f-one"><legend>Montáž, jednorázově</legend>
+        <div class="field"><label>Cena přestavby <span class="in"><input name="install" inputmode="decimal" value="30 000" aria-describedby="err-install price-help"><i aria-hidden="true">Kč</i></span></label>
+<p class="err" id="err-install" hidden></p></div>
+        <p class="help" id="price-help">Cenu pro svůj motor si nechte potvrdit. Výchozí ceny najdete v <a href="https://www.lpghavirov.cz/cenik.html" rel="noopener">ceníku na webu firmy</a>.</p>
+      </fieldset>
+    </form>
+    <div class="detail">
+      <table id="rozpis" hidden>
+        <caption>Rozpis za měsíc</caption>
+        <thead><tr><th scope="col"><span class="sr">Položka</span></th><th scope="col">Dnes na benzin</th><th scope="col">Po přestavbě</th></tr></thead>
+        <tbody class="rows">
+          <tr><th scope="row">LPG</th><td>0&nbsp;l</td><td><span id="l-lpg" data-v></span></td></tr>
+          <tr><th scope="row">Benzin</th><td id="l-pb" data-v></td><td id="l-rest" data-v></td></tr>
+          <tr><th scope="row">Za LPG</th><td>0&nbsp;Kč</td><td id="k-lpg" data-v></td></tr>
+          <tr><th scope="row">Za benzin</th><td id="k-pb" data-v></td><td id="k-rest" data-v></td></tr>
+          <tr class="total"><th scope="row">Palivo celkem</th><td id="c-pb" data-v></td><td id="c-lpg" data-v></td></tr>
+        </tbody>
+      </table>
+      <details class="how">
+        <summary>Jak počítáme</summary>
+        <p>Dnes: km ÷ 100 × spotřeba benzinu × cena benzinu.</p>
+        <p>Po přestavbě: km ÷ 100 × (spotřeba LPG × cena LPG + zbylá spotřeba benzinu × cena benzinu).</p>
+        <p>Za rok: měsíční rozdíl × 12. Návratnost: cena přestavby ÷ měsíční úspora, nahoru na celé měsíce.</p>
+        <p>Počítá se přímo ve vašem prohlížeči. Nic se neodesílá ani neukládá.</p>
+      </details>
+    </div>
   </div>
 </section>
 
-<section class="ask wrap" id="dotaz">
-  <div>
-    <h2>Než zavoláte</h2>
-    <ul>
-      <li>Značka, model a rok výroby</li>
-      <li>Kód motoru z technického průkazu</li>
-      <li>Objem a výkon motoru</li>
-      <li>Kolik za měsíc najezdíte a jakou máte spotřebu</li>
-    </ul>
-    <p>U přímovstřikových motorů servis na svém webu vede <a href="https://www.lpghavirov.cz/prestavba-tsi-tsfi-na-plyn.html" rel="noopener">seznam podporovaných kódů motorů</a>.</p>
-  </div>
-  <div class="draft">
-    <button type="button" id="make" hidden>Připravit text dotazu</button>
-    <div id="draft" hidden>
-      <label for="text">Text si upravte a zkopírujte</label>
-      <textarea id="text" rows="10" spellcheck="false"></textarea>
-      <button type="button" id="copy">Zkopírovat text</button>
-      <p id="copied" role="status"></p>
-    </div>
-    <p class="help">Ukázka nic neodesílá ani neukládá.</p>
-  </div>
-</section>
-
-<section class="steps">
+<section class="ask" id="dotaz">
   <div class="wrap">
-    <h2>Jak přestavba probíhá</h2>
-    <ol>
-      <li><b>Prohlídka vozu</b>Důkladně se zkontroluje, s jakým autem se pracuje.</li>
-      <li><b>Výběr sestavy</b>Komponenty podle technických možností vozu.</li>
-      <li><b>Montáž</b>Sekvenční vstřikování, s co nejmenším zásahem do auta.</li>
-      <li><b>Naladění</b>Nastavení řídicí jednotky a spotřeby.</li>
-    </ol>
-    <p>Firma uvádí přestavbu do dvou kalendářních dnů v předem domluveném termínu. Montuje sady BRC, EuropeGAS, Landi Renzo, Lovato, STAG, Magic, KME.</p>
+    <div>
+      <h2>Co si připravit k dotazu</h2>
+      <ul>
+        <li>značku, model a rok výroby auta</li>
+        <li>kód motoru z technického průkazu</li>
+        <li>objem a výkon motoru</li>
+        <li>měsíční nájezd a spotřebu</li>
+      </ul>
+      <p>Jezdíte s přímým vstřikováním? Podívejte se na <a href="https://www.lpghavirov.cz/prestavba-tsi-tsfi-na-plyn.html" rel="noopener">seznam kódů motorů</a>.</p>
+    </div>
+    <div class="draft">
+      <button type="button" id="make" hidden>Připravit text dotazu</button>
+      <noscript><p>Text dotazu si napište podle seznamu vlevo, nebo rovnou zavolejte na 605 184 514.</p></noscript>
+      <div id="draft" hidden>
+        <label for="text">Text si upravte a zkopírujte</label>
+        <textarea id="text" rows="11" spellcheck="false"></textarea>
+        <div id="stale" class="stale" hidden><p id="stale-msg" role="status"></p><button type="button" class="ghost" id="remake">Připravit znovu</button></div>
+        <button type="button" id="copy">Zkopírovat text</button>
+        <p id="copied" role="status"></p>
+      </div>
+      <p class="help">Stránka nic neodesílá ani neukládá. Text pošlete sami, až budete chtít.</p>
+    </div>
   </div>
 </section>
 
-<section class="shop" id="dilna">
-  <figure><img src="assets/dilna-1400.webp" srcset="assets/dilna-700.webp 700w, assets/dilna-1400.webp 1400w" sizes="(min-width:900px) 55vw, 100vw" width="1400" height="932" loading="lazy" alt="Mechanik u otevřené kapoty auta v dílně"><figcaption>Ilustrační foto, ne tato dílna</figcaption></figure>
-  <div>
-    <h2>Dílna je v Horní Suché</h2>
-    <p>Firma vystupuje jako LPG přestavby Havířov, přijedete ale do sousední obce:</p>
-    <address>Roman Lacko<br>Volontérská 386/12<br>735 35 Horní Suchá</address>
-    <p class="big"><a href="tel:+420605184514">605 184 514</a></p>
-    <p><a href="mailto:lpghavirov@email.cz">lpghavirov@email.cz</a></p>
-    <p class="acts"><a href="https://www.google.com/maps/search/?api=1&amp;query=Volont%C3%A9rsk%C3%A1+386%2F12+Horn%C3%AD+Such%C3%A1" rel="noopener">Otevřít v Mapách Google</a> <a href="servis.html">Opravy a servis</a></p>
+<section class="line wrap" aria-labelledby="line-h">
+  <div class="line-head">
+    <h2 id="line-h">Jak přestavba probíhá</h2>
+    <p>Přestavba trvá do dvou kalendářních dnů, termín se domlouvá předem. Montují se sady BRC, EuropeGAS, Landi Renzo, Lovato, STAG, Magic, KME.</p>
+    <figure><img src="assets/sada-1280.webp" srcset="assets/sada-640.webp 640w, assets/sada-1280.webp 1280w" sizes="(min-width:900px) 520px, 100vw" width="1280" height="853" loading="lazy" alt="Rozložená sada LPG: řídicí jednotka, reduktor, vstřikovače, filtr, hadice a kabely"><figcaption>Ilustrační foto dílů plynové sady</figcaption></figure>
+  </div>
+  <ol class="hose">
+    <li><h3>Prohlídka vozu</h3><p>Důkladná kontrola auta, které se bude přestavovat.</p></li>
+    <li><h3>Výběr sestavy</h3><p>Komponenty podle technických možností vozu.</p></li>
+    <li><h3>Montáž</h3><p>Sekvenční vstřikování s co nejmenším zásahem do auta.</p></li>
+    <li><h3>Naladění</h3><p>Nastavení řídicí jednotky a spotřeby.</p></li>
+  </ol>
+</section>
+
+<section class="sign" id="kde" aria-labelledby="kde-h">
+  <div class="wrap">
+    <div>
+      <h2 id="kde-h">LPG Havířov najdete v&nbsp;sousední Horní Suché</h2>
+      <address>Volontérská 386/12<br>735 35 Horní Suchá</address>
+      <p class="map"><a href="https://www.google.com/maps/search/?api=1&amp;query=Volont%C3%A9rsk%C3%A1+386%2F12+Horn%C3%AD+Such%C3%A1" rel="noopener">Otevřít trasu v Mapách Google</a></p>
+    </div>
+    <div class="reach">
+      <p>Roman Lacko</p>
+      <p class="big"><a href="tel:+420605184514">605 184 514</a></p>
+      <p><a href="mailto:lpghavirov@email.cz">lpghavirov@email.cz</a></p>
+      <p class="svc">Máte auto k opravě nebo už jezdíte na LPG? <a href="servis.html">Služby dílny</a></p>
+    </div>
   </div>
 </section>
 </main>
 <footer class="wrap">
-  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b> Nic neodesílá a neměří návštěvnost. Údaje zkontrolovány 1.&nbsp;1.&nbsp;2027 podle webu firmy Roman Lacko, IČO 76198294.</p>
-  <p><a href="https://www.lpghavirov.cz/" rel="noopener">Původní web firmy</a>. Fotografie jsou ilustrační (autoři: Dextar Studio, <a href="kredity.html">kredity</a>).</p>
+  <p><b>Nezávislý návrh. Toto není oficiální web firmy.</b></p>
+  <p>Údaje podle <a href="https://www.lpghavirov.cz/" rel="noopener">webu firmy</a>, stav k 1.&nbsp;1.&nbsp;2027. IČO 76198294.</p>
+  <p>Ilustrační fotografie: Rudolf Stricker, Dennis Schoone, LPGPARTS. <a href="kredity.html">Licence a kredity</a></p>
 </footer>
+<script src="calc.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
